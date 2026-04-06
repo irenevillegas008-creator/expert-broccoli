@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Guía Delantero</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:black;
+  color:white;
+}
+
+/* PORTADA */
+.portada{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1606925797303-0f7e7a5f9c5b') no-repeat center/cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.overlay{
+  background:rgba(0,0,0,0.6);
+  padding:30px;
+  text-align:center;
+  border-radius:15px;
+}
+
+.overlay h1{
+  color:#00aaff;
+  font-size:30px;
+  margin:0;
+}
+
+.overlay h2{
+  font-size:45px;
+  margin:10px 0;
+}
+
+.boton{
+  padding:12px 25px;
+  background:#00aaff;
+  border:none;
+  color:white;
+  font-size:18px;
+  border-radius:10px;
+}
+
+/* CONTENIDO */
+#contenido{
+  display:none;
+  padding:20px;
+}
+
+h2{
+  color:#00aaff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PORTADA -->
+<div class="portada">
+  <div class="overlay">
+    <h1>LA GUÍA DEL</h1>
+    <h2>DELANTERO</h2>
+    <button class="boton" onclick="mostrar()">ENTRAR</button>
+  </div>
+</div>
+
+<!-- CONTENIDO -->
+<div id="contenido">
+
+<h2>⚽ 30 Tips para Delanteros</h2>
+<p>
+1. Define rápido<br>
+2. Anticipa jugadas<br>
+3. Muévete sin balón<br>
+4. Practica ambas piernas<br>
+5. Mantén la calma<br>
+6. Mira al arquero<br>
+7. Busca espacios<br>
+8. Desmárcate siempre<br>
+9. Mejora tu primer toque<br>
+10. Practica definición<br>
+11. Usa el cuerpo<br>
+12. Sé explosivo<br>
+13. Entrena velocidad<br>
+14. Lee el juego<br>
+15. Sé oportunista<br>
+16. Confía en ti<br>
+17. Practica tiros<br>
+18. No dudes<br>
+19. Trabaja en equipo<br>
+20. Ataca rebotes<br>
+21. Aprende de errores<br>
+22. Observa profesionales<br>
+23. Mantente concentrado<br>
+24. Mejora reacción<br>
+25. Practica cabeceo<br>
+26. Controla presión<br>
+27. Usa fintas<br>
+28. Entrena definición 1v1<br>
+29. Mejora resistencia<br>
+30. Nunca te rindas
+</p>
+
+<h2>🔥 30 Ejercicios para Caderas</h2>
+<p>
+Sentadillas, zancadas, puente de glúteo, elevaciones de pierna, skipping, saltos laterales, estocadas, escaladores, planchas dinámicas...
+</p>
+
+<h2>⚽ 30 Ejercicios con balón</h2>
+<p>
+Conducción, regates, tiros, control orientado, pases, dominio, cambios de ritmo, finalización...
+</p>
+
+<h2>💪 Motivación</h2>
+<p>
+Entrena cada día como si fuera la final. Nadie te regala nada, tú lo ganas.
+</p>
+
+</div>
+
+<script>
+function mostrar(){
+  document.querySelector(".portada").style.display="none";
+  document.getElementById("contenido").style.display="block";
+}
+</script>
+
+</body>
+  </html>
